@@ -6,4 +6,3 @@ N. Hayase, T. Harada, “Optical study of beyond EUV mask and mirrors,” J. Mic
 
 engrXiv: https://doi.org/10.31224/7648
 
-SPIE JM3: https://doi.org/10.1117/1.JMM.25.4.044402
